@@ -1,0 +1,10 @@
+name: ara3822
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Street Skills Trainer — hands-on accessible urban mobility trainer with progressive exercises and immediate feedback (ARA 3822, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3822:
+    main: src/main.cr
